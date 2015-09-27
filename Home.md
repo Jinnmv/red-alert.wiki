@@ -7,6 +7,8 @@ UI:
 * http://imperavi.com/kube/
 * http://weice.in/ivory
 
+UI toolkit:
+* https://github.com/matthewhartman/base
 
 CSS collapsible list:
 * http://experiments.wemakesites.net/css3-treeview.html
