@@ -16,3 +16,6 @@ http://passportjs.org/
 
 ##### Editable Grid
 http://www.editablegrid.net/en/
+
+##### Tabs
+http://csscience.com/css3-tabs/
